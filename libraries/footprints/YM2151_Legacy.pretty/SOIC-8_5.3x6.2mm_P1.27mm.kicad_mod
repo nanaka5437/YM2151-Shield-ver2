@@ -1,0 +1,287 @@
+(footprint "SOIC-8_5.3x6.2mm_P1.27mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "8-Lead Plastic Small Outline, 5.3x6.2mm Body (http://www.ti.com.cn/cn/lit/ds/symlink/tl7705a.pdf)")
+	(tags "SOIC 1.27")
+	(property "Reference" "REF**"
+		(at 0 -0.127 0)
+		(layer "F.SilkS")
+		(uuid "da976e89-1f17-4a76-bfee-6edb26c190f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SOIC-8_5.3x6.2mm_P1.27mm"
+		(at 0 4.13 0)
+		(layer "F.Fab")
+		(uuid "b16ab236-1c6a-4b27-a6f9-4d48d9a8313c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f77fca7b-2315-4c2b-a73e-1aaf38880c6d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ba00476-2876-46e5-a31c-4da25c91c8a9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "/Sheet5BAEAB22/")
+	(sheetfile "file5BAEAB22.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.75 -3.205)
+		(end -2.75 -2.55)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4e7dea1a-129a-4c42-822f-266cfeffd3ae")
+	)
+	(fp_line
+		(start -2.75 -3.205)
+		(end 2.75 -3.205)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4bb425e9-d6ec-40ee-b29d-98a4c064ce72")
+	)
+	(fp_line
+		(start -2.75 -2.55)
+		(end -4.5 -2.55)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "35820796-5668-44c4-844e-e046e05aecba")
+	)
+	(fp_line
+		(start -2.75 3.205)
+		(end -2.75 2.455)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb50b49b-b1f0-420a-a019-479c53934284")
+	)
+	(fp_line
+		(start -2.75 3.205)
+		(end 2.75 3.205)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8a296693-d296-4794-b7c2-044a1eaef2b2")
+	)
+	(fp_line
+		(start 2.75 -3.205)
+		(end 2.75 -2.455)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "61ddd284-0574-4598-9507-3b5b68a8b27f")
+	)
+	(fp_line
+		(start 2.75 3.205)
+		(end 2.75 2.455)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f348d0f-3957-46bb-8dd1-7daa5e0ca971")
+	)
+	(fp_line
+		(start -4.83 -3.35)
+		(end -4.83 3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "00aca478-b6ab-48a1-841a-69bd771fdccf")
+	)
+	(fp_line
+		(start -4.83 -3.35)
+		(end 4.83 -3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2d481b52-818a-42de-86a4-840f8ef15749")
+	)
+	(fp_line
+		(start -4.83 3.35)
+		(end 4.83 3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f3d03ceb-16dc-47ca-8057-d5e2a43c4e09")
+	)
+	(fp_line
+		(start 4.83 -3.35)
+		(end 4.83 3.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6cbce320-e244-412b-b9d6-382cf3c65fcd")
+	)
+	(fp_line
+		(start -2.65 -2.1)
+		(end -1.65 -3.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8e0a62f1-f3bf-43cc-aab4-ecfd8a1b8964")
+	)
+	(fp_line
+		(start -2.65 3.1)
+		(end -2.65 -2.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d6d6e99d-8c6c-4a72-89c4-049dea615359")
+	)
+	(fp_line
+		(start -1.65 -3.1)
+		(end 2.65 -3.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "890c2549-63b8-40a0-b011-38120235f92e")
+	)
+	(fp_line
+		(start 2.65 -3.1)
+		(end 2.65 3.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f005ac60-722f-4f3e-97b7-c7764272cfbc")
+	)
+	(fp_line
+		(start 2.65 3.1)
+		(end -2.65 3.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e594fbe1-f6d5-4146-a988-60623c8ce2e9")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "1f759b52-6e00-43af-8f0d-470b70972b73")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.7 -1.905)
+		(size 1.75 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e6a53fab-2af6-4a62-9870-896e90a3838c")
+	)
+	(pad "2" smd rect
+		(at -3.7 -0.635)
+		(size 1.75 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ed1e600e-8235-44b8-ac99-197400b7120f")
+	)
+	(pad "3" smd rect
+		(at -3.7 0.635)
+		(size 1.75 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8a1ed45b-5498-4406-b821-0d68dc92f7b2")
+	)
+	(pad "4" smd rect
+		(at -3.7 1.905)
+		(size 1.75 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "484f5a39-f065-4967-b3e8-7b4e888dd4fb")
+	)
+	(pad "5" smd rect
+		(at 3.7 1.905)
+		(size 1.75 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bb8082c9-2985-4ec3-880a-8d1dd31d114f")
+	)
+	(pad "6" smd rect
+		(at 3.7 0.635)
+		(size 1.75 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d0b97a75-5f30-4efb-a101-b856a18fa966")
+	)
+	(pad "7" smd rect
+		(at 3.7 -0.635)
+		(size 1.75 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "48999642-4a4d-4bda-a851-f68f0486f5ac")
+	)
+	(pad "8" smd rect
+		(at 3.7 -1.905)
+		(size 1.75 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f3a25167-f590-496a-87ae-8e11e4d30c53")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_5.3x6.2mm_P1.27mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1597,7 +1597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_5.3x6.2mm_P1.27mm"
+		(property "Footprint" "YM2151_Legacy:SOIC-8_5.3x6.2mm_P1.27mm"
 			(at 125.73 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1992,7 +1992,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 99.822 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -2073,7 +2073,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 93.98 66.802 90)
 			(hide yes)
 			(show_name no)
@@ -2154,7 +2154,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 92.71 94.742 90)
 			(hide yes)
 			(show_name no)
@@ -2235,7 +2235,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+		(property "Footprint" "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 			(at 146.812 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -2316,7 +2316,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "YM2151_Legacy:CP_Radial_D5.0mm_P2.50mm"
 			(at 102.5652 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2395,7 +2395,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm"
+		(property "Footprint" "YM2151_Legacy:CP_Radial_D8.0mm_P5.00mm"
 			(at 166.37 49.8348 0)
 			(hide yes)
 			(show_name no)
@@ -2474,7 +2474,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm"
+		(property "Footprint" "YM2151_Legacy:CP_Radial_D8.0mm_P5.00mm"
 			(at 119.38 49.8348 0)
 			(hide yes)
 			(show_name no)
@@ -2553,7 +2553,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 			(at 77.47 69.5452 0)
 			(hide yes)
 			(show_name no)
@@ -2632,7 +2632,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 			(at 77.47 97.4852 0)
 			(hide yes)
 			(show_name no)

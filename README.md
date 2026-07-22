@@ -29,12 +29,14 @@ KiCad 10で[`YM2151 Shield.kicad_pro`](./YM2151%20Shield.kicad_pro)を開いて�
 - デジタルGND（`GND`）とアナログGND（`GNDA`）は分離されています。
 - 両GNDは`NT1`（Net-Tie）で一点接続されています。
 - ローカルライブラリのパスは`${KIPRJMOD}`基準の相対パスです。
+- `libraries/footprints/YM2151_Legacy.pretty`には、旧版KiCadから移行したPCB上のパッド形状を保持するフットプリントを収録しています。
 
 ## 検証状況
 
 - ERC: エラー0、警告0
 - PCB: 短絡0、未配線0、フットプリントエラー0
-- 残るDRC警告は既存のフットプリント差異およびシルク関連です。
+- ライブラリとPCBのフットプリント差異: 0
+- 残るDRC警告はシルク関連のみです。
 
 ## 製造データ
 

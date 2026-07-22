@@ -1186,7 +1186,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+	(footprint "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b820ec8")
 		(at 137.922 112.649 -90)
@@ -1432,7 +1432,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+	(footprint "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b820eee")
 		(at 132.842 112.649 -90)
@@ -1678,7 +1678,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+	(footprint "YM2151_Legacy:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b820eff")
 		(at 176.53 82.677 -90)
@@ -1880,7 +1880,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+	(footprint "YM2151_Legacy:CP_Radial_D5.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b820f84")
 		(at 185.674 76.581)
@@ -3250,7 +3250,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm"
+	(footprint "YM2151_Legacy:CP_Radial_D8.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b82102f")
 		(at 146.558 116.205 180)
@@ -5000,7 +5000,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+	(footprint "YM2151_Legacy:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b821040")
 		(at 130.81 100.965 -90)
@@ -5202,7 +5202,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+	(footprint "YM2151_Legacy:CP_Radial_D5.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8210c5")
 		(at 196.85 76.581)
@@ -6572,7 +6572,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+	(footprint "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8210da")
 		(at 187.198 104.521 180)
@@ -6818,7 +6818,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+	(footprint "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8210ef")
 		(at 187.198 108.077 180)
@@ -7064,7 +7064,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+	(footprint "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b821104")
 		(at 198.374 103.505 -90)
@@ -7310,7 +7310,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+	(footprint "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b821119")
 		(at 209.55 108.585 90)
@@ -7556,7 +7556,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+	(footprint "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b82112e")
 		(at 207.01 94.361 -90)
@@ -7802,7 +7802,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+	(footprint "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b821143")
 		(at 207.01 84.709 -90)
@@ -8048,7 +8048,7 @@
 			)
 		)
 	)
-	(footprint "Diode_THT:D_A-405_P2.54mm_Vertical_CathodeUp"
+	(footprint "YM2151_Legacy:D_A-405_P2.54mm_Vertical_CathodeUp"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b821260")
 		(at 168.91 104.521)
@@ -8305,7 +8305,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:PinHeader_1x02_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b821276")
 		(at 142.494 101.981 90)
@@ -9174,7 +9174,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8212b2")
 		(at 136.906 101.981)
@@ -9351,7 +9351,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8212c0")
 		(at 169.418 109.601)
@@ -9528,7 +9528,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8212ce")
 		(at 194.818 101.473 180)
@@ -9705,7 +9705,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8212dc")
 		(at 191.262 107.061 90)
@@ -9882,7 +9882,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8212ea")
 		(at 202.438 105.029 -90)
@@ -10059,7 +10059,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8212f8")
 		(at 194.818 105.029 -90)
@@ -10236,7 +10236,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b821306")
 		(at 205.994 107.061 90)
@@ -10413,7 +10413,7 @@
 			)
 		)
 	)
-	(footprint "Package_DIP:DIP-14_W7.62mm_LongPads"
+	(footprint "YM2151_Legacy:DIP-14_W7.62mm_LongPads"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b821344")
 		(at 138.43 96.901 180)
@@ -10816,7 +10816,7 @@
 			)
 		)
 	)
-	(footprint "Package_DIP:DIP-24_W15.24mm_LongPads"
+	(footprint "YM2151_Legacy:DIP-24_W15.24mm_LongPads"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b821370")
 		(at 142.494 96.901 90)
@@ -11318,7 +11318,7 @@
 			)
 		)
 	)
-	(footprint "Package_DIP:DIP-6_W7.62mm_LongPads"
+	(footprint "YM2151_Legacy:DIP-6_W7.62mm_LongPads"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b82138a")
 		(at 158.75 110.109 90)
@@ -11620,7 +11620,7 @@
 			)
 		)
 	)
-	(footprint "Package_DIP:DIP-16_W7.62mm_LongPads"
+	(footprint "YM2151_Legacy:DIP-16_W7.62mm_LongPads"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8213ae")
 		(at 180.848 81.661)
@@ -12034,7 +12034,7 @@
 			)
 		)
 	)
-	(footprint "Package_DIP:DIP-14_W7.62mm_LongPads"
+	(footprint "YM2151_Legacy:DIP-14_W7.62mm_LongPads"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8213d0")
 		(at 194.1068 81.8134)
@@ -12437,7 +12437,7 @@
 			)
 		)
 	)
-	(footprint "Crystal:Crystal_HC49-4H_Vertical"
+	(footprint "YM2151_Legacy:Crystal_HC49-4H_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b8213e7")
 		(at 137.922 108.585 180)
@@ -12711,7 +12711,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005b89ff1f")
 		(at 133.35 104.013 90)
@@ -12888,7 +12888,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+	(footprint "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bdfbe72")
 		(at 206.121 120.523 -90)
@@ -13134,7 +13134,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm"
+	(footprint "YM2151_Legacy:C_Disc_D6.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bdfbe87")
 		(at 192.659 132.969)
@@ -13380,7 +13380,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+	(footprint "YM2151_Legacy:CP_Radial_D5.0mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bdfbf0c")
 		(at 194.945 116.713 90)
@@ -14750,7 +14750,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm"
+	(footprint "YM2151_Legacy:CP_Radial_D8.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bdfbfb7")
 		(at 158.115 132.207 180)
@@ -16500,7 +16500,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm"
+	(footprint "YM2151_Legacy:CP_Radial_D8.0mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bdfc062")
 		(at 168.91 132.207 180)
@@ -18250,7 +18250,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bdfc070")
 		(at 186.817 132.842)
@@ -18427,7 +18427,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bdfc07e")
 		(at 198.247 120.142)
@@ -18604,7 +18604,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bdfc08c")
 		(at 198.12 125.73 90)
@@ -18781,7 +18781,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
+	(footprint "YM2151_Legacy:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005bdfc09a")
 		(at 182.88 123.317 90)
@@ -19225,7 +19225,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Package_SO:SOIC-8_5.3x6.2mm_P1.27mm"
+	(footprint "YM2151_Legacy:SOIC-8_5.3x6.2mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005c09ffe1")
 		(at 190.373 122.301 180)
@@ -19645,7 +19645,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+	(footprint "YM2151_Legacy:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "00000000-0000-0000-0000-00005b820ed9")
 		(at 148.59 86.741)
