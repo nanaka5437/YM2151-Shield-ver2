@@ -1,51 +1,51 @@
 # YM2151 Shield
 
-KiCad 10用のYM2151 Shieldハードウェアプロジェクトです。
+This is a YM2151 Shield hardware project for KiCad 10.
 
-## 開き方
+## Opening the Project
 
-KiCad 10で[`YM2151 Shield.kicad_pro`](./YM2151%20Shield.kicad_pro)を開いてください。
+Open [`YM2151 Shield.kicad_pro`](./YM2151%20Shield.kicad_pro) in KiCad 10.
 
-## フォルダ構成
+## Repository Structure
 
 ```text
 .
-├── YM2151 Shield.kicad_pro        # KiCadプロジェクト
-├── YM2151 Shield.kicad_sch        # メイン回路図
-├── file5BAEAB22.kicad_sch         # 階層回路図
-├── YM2151 Shield.kicad_pcb        # PCBレイアウト
-├── fp-lib-table                   # プロジェクト用フットプリント設定
-├── sym-lib-table                  # プロジェクト用シンボル設定
+├── YM2151 Shield.kicad_pro        # KiCad project
+├── YM2151 Shield.kicad_sch        # Main schematic
+├── file5BAEAB22.kicad_sch         # Hierarchical schematic sheet
+├── YM2151 Shield.kicad_pcb        # PCB layout
+├── fp-lib-table                   # Project footprint library table
+├── sym-lib-table                  # Project symbol library table
 ├── libraries/
-│   ├── symbols/                   # プロジェクト固有シンボル
-│   ├── footprints/                # プロジェクト固有フットプリント
-│   └── 3dmodels/                  # プロジェクト固有3Dモデル
+│   ├── symbols/                   # Project-specific symbols
+│   ├── footprints/                # Project-specific footprints
+│   └── 3dmodels/                  # Project-specific 3D models
 └── manufacturing/
-    └── gerbers/                   # 製造用出力
+    └── gerbers/                   # Manufacturing outputs
 ```
 
-## 設計上の注意
+## Design Notes
 
-- デジタルGND（`GND`）とアナログGND（`GNDA`）は分離されています。
-- 両GNDは`NT1`（Net-Tie）で一点接続されています。
-- ローカルライブラリのパスは`${KIPRJMOD}`基準の相対パスです。
-- `libraries/footprints/YM2151_Legacy.pretty`には、旧版KiCadから移行したPCB上のパッド形状を保持するフットプリントを収録しています。
+- Digital ground (`GND`) and analog ground (`GNDA`) are kept separate.
+- The two ground domains are connected at a single point through `NT1` (Net-Tie).
+- Local library paths are relative to `${KIPRJMOD}`.
+- `libraries/footprints/YM2151_Legacy.pretty` contains project-local footprints that preserve the pad geometry migrated from the earlier KiCad project.
 
-## 検証状況
+## Validation Status
 
-- ERC: エラー0、警告0
-- PCB: 短絡0、未配線0、フットプリントエラー0
-- ライブラリとPCBのフットプリント差異: 0
-- 残るDRC警告はシルク関連のみです。
+- ERC: 0 errors, 0 warnings
+- PCB: 0 shorts, 0 unconnected items, 0 footprint errors
+- Library-to-board footprint mismatches: 0
+- The remaining DRC warnings relate only to silkscreen geometry.
 
-## 製造データ
+## Manufacturing Data
 
-既存のGerber ZIPは[`manufacturing/gerbers/`](./manufacturing/gerbers/)に格納しています。KiCadから再出力する場合も同じフォルダが出力先になります。
+The existing Gerber ZIP archive is stored in [`manufacturing/gerbers/`](./manufacturing/gerbers/). KiCad is also configured to use this directory when regenerating manufacturing outputs.
 
-## ライセンス
+## License
 
 Copyright (c) 2026 nanamitm
 
-このリポジトリの独自ハードウェア設計、ローカルライブラリおよび製造データは、特に明記がない限り[CERN Open Hardware Licence Version 2 - Weakly Reciprocal](./LICENSE)（`CERN-OHL-W-2.0`）の下で提供します。
+Unless otherwise noted, the original hardware design, local libraries, and manufacturing data in this repository are provided under the [CERN Open Hardware Licence Version 2 - Weakly Reciprocal](./LICENSE) (`CERN-OHL-W-2.0`).
 
-第三者由来のKiCadライブラリ要素やその他の素材には、それぞれの元のライセンスが適用されます。
+Third-party KiCad library elements and other third-party materials remain subject to their respective original licenses.
