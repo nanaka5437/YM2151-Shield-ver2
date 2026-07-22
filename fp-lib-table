@@ -1,0 +1,4 @@
+(fp_lib_table
+	(lib (name "Socket_Arduino_Uno") (type "KiCad") (uri "${KIPRJMOD}/libraries/footprints/Socket_Arduino_Uno.pretty") (options "") (descr "Arduino shield connector footprints"))
+	(lib (name "MyLibParts") (type "KiCad") (uri "${KIPRJMOD}/libraries/footprints/MyLibParts.pretty") (options "") (descr "Project footprints"))
+)
