@@ -16,6 +16,8 @@ Open [`YM2151 Shield.kicad_pro`](./YM2151%20Shield.kicad_pro) in KiCad 10.
 ├── YM2151 Shield.kicad_pcb        # PCB layout
 ├── fp-lib-table                   # Project footprint library table
 ├── sym-lib-table                  # Project symbol library table
+├── firmware/
+│   └── YM2151_Test/                # Arduino test sketch
 ├── libraries/
 │   ├── symbols/                   # Project-specific symbols
 │   ├── footprints/                # Project-specific footprints
@@ -23,6 +25,11 @@ Open [`YM2151 Shield.kicad_pro`](./YM2151%20Shield.kicad_pro) in KiCad 10.
 └── manufacturing/
     └── gerbers/                   # Manufacturing outputs
 ```
+
+## Firmware
+
+[`firmware/YM2151_Test/`](./firmware/YM2151_Test/) contains a standalone Arduino
+test sketch for the YM2151 Shield.
 
 ## Design Notes
 
