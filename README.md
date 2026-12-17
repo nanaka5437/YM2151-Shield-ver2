@@ -51,7 +51,7 @@ The existing Gerber ZIP archive is stored in [`manufacturing/gerbers/`](./manufa
 
 ## License
 
-Copyright (c) 2026 nanamitm
+Copyright (c) 2026 nanaka5437
 
 Unless otherwise noted, the original hardware design, local libraries, and manufacturing data in this repository are provided under the [CERN Open Hardware Licence Version 2 - Weakly Reciprocal](./LICENSE) (`CERN-OHL-W-2.0`).
 
